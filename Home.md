@@ -3,4 +3,5 @@
 ## General Resources 
 
 ## Workshop Tasks
+- [[Trilobot-Building]]
 
