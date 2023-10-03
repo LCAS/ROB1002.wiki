@@ -18,7 +18,8 @@ Test the Camera
 - Connect the camera ribbon cable to port labeled camera on the pi.
 - You can open up the camera connector by gently pulling the grey part upwards slightly. 
 - Poke the cable into the connector with the blue side of the cable pointing towards the Pi's USB port.
-- Push down the grey bit of the connector to lock it in place. 
+- Push down the grey bit of the connector to lock it in place.
+- Don't connect to the display connector at the other end that is very similar!
 - In a terminal run ```libcamera-still -o test.jpg``` a window showing the camera image show show for 5 seconds.
 
 Connect remotley to the pi.
@@ -95,11 +96,13 @@ Lay the camera down, so that its board fits into the hashed area, like so:
 
 In the rover standoff set you will find some very small M2 nuts and bolts. Use them to attach the camera to the camera board. Do this by inserting the screws from the CAM CABLE side so they stick up out of the front side of the camera.
 
-Then, take the M2 nuts and screw them on to the front. You should now have an assembly that looks like this:
+Make sure the nuts are on the front of the camera and the screws are put through from the back of the camera.
+
+Then, take the M2 nuts and screw them onto the front. You should now have an assembly that looks like this:
 
 ![image](https://github.com/LCAS/ROB1002/assets/6209386/88add62d-fc7e-411a-81a2-6131c42f9ba1)
 
-Next, get out the Raspberry Pi 4, take the free end of the camera cable, and connect it to the Pi. You can open up the camera connector by gently pulling the grey part upwards slightly. Poke the cable into the connector with the blue side of the cable pointing towards the Pi's USB ports, and then push down the grey bit of the connector down to lock it in place. The camera connector is the one in the middle of the Pi - don't be lured in by the display connector at the other end that is very similar!
+This is what the camera and Pi should look like:
 
 ![image](https://github.com/LCAS/ROB1002/assets/6209386/5c3c7f93-b6f1-418f-8307-c52074c5efe8)
 
