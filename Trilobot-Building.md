@@ -16,6 +16,9 @@ Config Settings
 
 Test the Camera
 - Connect the camera ribbon cable to port labeled camera on the pi.
+- You can open up the camera connector by gently pulling the grey part upwards slightly. 
+- Poke the cable into the connector with the blue side of the cable pointing towards the Pi's USB port.
+- Push down the grey bit of the connector to lock it in place. 
 - In a terminal run ```libcamera-still -o test.jpg``` a window showing the camera image show show for 5 seconds.
 
 Connect remotley to the pi.
