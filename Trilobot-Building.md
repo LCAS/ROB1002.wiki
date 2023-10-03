@@ -234,3 +234,31 @@ To run one, just type ```python3``` and then the name of the example - e.g.
 ```
 python3 flash_underlights.py
 ```
+
+Troubleshooting
+If there is an error about sn3218 package, install the older version:
+```
+pip3 install sn3218==1.2.7
+```
+
+Also may need to install the trilotbot python package;
+```
+pip3 install trilobot 
+```
+
+## 5. Download ROB1002 code
+Open a terminal and run:
+```
+git clone https://github.com/LCAS/ROB1002.git
+```
+
+Navigate to the ROS example scripts package:
+```
+cd ~/ROB1002/scripts
+```
+
+Run one of the scripts, this will make the robot move:
+```
+python3 movements.py
+```
+
