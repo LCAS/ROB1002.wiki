@@ -270,7 +270,7 @@ python3 movements.py
 ```
 
 # Troubleshooting
-## VNC not showing desktop
+## VNC Not Showing Desktop
 ```
 sudo nano /boot/config.txt
 ```
