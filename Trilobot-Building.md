@@ -11,6 +11,7 @@ The micro SD card should already have Pi OS installed, plug the SD card into the
 Config Settings
 - Open a terminal and enter ```sudo raspi-config``` to open the Raspberry Pi config settings.
 - Under Interfacing Options enable SSH, VNC, Camera and I2C.
+- Click OK, then Finish.
 - Reboot the Pi.
 - Open a terminal run ```ifconfig``` note down the IP address.
 
@@ -213,10 +214,11 @@ Connect to the Raspberry Pi if not already.
 
 Open up a terminal - click on the terminal icon in the taskbar or find it in the menus.
 
-Run each command separately:
+To download and install the trilobot library run each command separately:
 ```
-git clone https://github.com/pimoroni/trilobot-python
-cd trilobot-python
+wget https://github.com/pimoroni/trilobot-python/archive/refs/tags/v0.0.2.zip
+unzip v0.0.2.zip
+cd trilobot-python-0.0.2/
 sudo ./install.sh
 ```
 
@@ -224,7 +226,8 @@ This downloads the Trilobot software from Github to your Pi. We then navigate in
 
 After the installer's done its thing, you can delete the downloaded directory to keep everything tidy:
 ```
-sudo rm -r ~/trilobot-python/
+sudo rm -r ~/trilobot-python-0.0.2/
+sudo rm -r ~/v0.0.2.zip
 ```
 
 Once everything's installed, it's probably a good idea to reboot again.
@@ -239,17 +242,6 @@ and type ```ls``` to view a list of them. You can find more details about what e
 To run one, just type ```python3``` and then the name of the example - e.g.
 ```
 python3 flash_underlights.py
-```
-
-Troubleshooting
-If there is an error about sn3218 package, install the older version:
-```
-pip3 install sn3218==1.2.7
-```
-
-Also may need to install the trilotbot python package;
-```
-pip3 install trilobot 
 ```
 
 ## 5. Download ROB1002 code
