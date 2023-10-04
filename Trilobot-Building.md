@@ -284,6 +284,8 @@ hdmi_force_hotplug=1
 ## Pi Camera V2 Not Working
 If the camera not working gently push the black connector above the camera into the board, then reboot.
 
+![272237380-865625c4-fb2a-4497-86c0-e876ce416814](https://github.com/LCAS/ROB1002/assets/6209386/2e7e4975-232e-41f2-bd86-2e47daf1915a)
+
 If still not working try:
 ```
 sudo nano /boot/config.txt
