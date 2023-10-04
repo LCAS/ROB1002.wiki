@@ -13,7 +13,12 @@ Config Settings
 - Under Interfacing Options enable SSH, VNC, Camera and I2C.
 - Click OK, then Finish.
 - Reboot the Pi.
-- Open a terminal run ```ifconfig``` note down the IP address.
+- Open a terminal run ```ifconfig``` note down the IP address, under wlan0 after inet is the IP address (e.g. here 192.168.1.22):
+
+```
+wlan0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 192.168.1.22  netmask 255.255.255.0  broadcast 192.168.1.255
+```
 
 Test the Camera
 - Connect the camera ribbon cable to port labeled camera on the pi.
