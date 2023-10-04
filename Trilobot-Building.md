@@ -245,6 +245,10 @@ python3 flash_underlights.py
 ```
 
 ## 5. Download ROB1002 code
+Return to the home directory:
+```
+cd
+```
 Open a terminal and run:
 ```
 git clone https://github.com/LCAS/ROB1002.git
