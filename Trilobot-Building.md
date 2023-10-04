@@ -269,3 +269,26 @@ Run one of the scripts, this will make the robot move:
 python3 movements.py
 ```
 
+# Troubleshooting
+## VNC not showing desktop
+```
+sudo nano /boot/config.txt
+```
+
+Uncomment:
+```
+hdmi_force_hotplug=1
+```
+
+## Pi Camera V2 Not Working
+If the camera not working gently push the black connector above the camera into the board, then reboot.
+
+If still not working try:
+```
+sudo nano /boot/config.txt
+```
+Add at bottom:
+```
+dtoverlay=imx219
+```
+
