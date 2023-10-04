@@ -26,7 +26,8 @@ Test the Camera
 - Poke the cable into the connector with the blue side of the cable pointing towards the Pi's USB port.
 - Push down the grey bit of the connector to lock it in place.
 - Don't connect to the display connector at the other end that is very similar!
-- In a terminal run ```libcamera-still -o test.jpg``` a window showing the camera image show show for 5 seconds.
+- In a terminal run ```libcamera-hello -t 0``` a window showing the camera image will pop up.
+- If the camera isn't working see [Troubleshooting](https://github.com/LCAS/ROB1002/wiki/Trilobot-Building#pi-camera-v2-not-working) below.
 
 Connect remotley to the pi.
 - On laptop connect to MiniRobots WiFi network.
