@@ -10,5 +10,6 @@ Please do this well in advance of the workshop as occasionally Autodesk ask for 
 - Once you have an account go back to the [Autodesk](https://www.autodesk.com/education/edu-software/overview) website.
 - Under Fusion 360 click on "Get Product", download and install.
 - If you have an Ubuntu/Linux computer you can access Fusion 360 on any web browser [Fusion 360 Online](https://fusion.online.autodesk.com/).
+- If you have any problems signing up for an account please email or message us on teams.
 
 
