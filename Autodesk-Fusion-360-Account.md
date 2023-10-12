@@ -3,7 +3,7 @@ The CAD software we will be using in the module is Autodesk Fusion 360, it is av
 Please do this well in advance of the workshop as occasionally Autodesk ask for more info to confirm student status.
 
 ## Sign up for an account and download Fusion 360
-- Go to [Autodesk](https://www.autodesk.com/education/edu-software/overview) website.
+- Go to the [Autodesk](https://www.autodesk.com/education/edu-software/overview) website.
 - Click on "Get Started"
 - This takes you to the page "Get Educational Access", enter student and date of birth.
 - On the next page make sure you enter your student ```students.lincoln.ac.uk``` email address.
