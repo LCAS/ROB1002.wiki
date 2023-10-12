@@ -1,6 +1,6 @@
 The CAD software we will be using in the module is Autodesk Fusion 360, it is available on Windows, Mac and online free for students but you need to create a student account.
 
-Please do this well in advance of the workshop as occasionally Autodesk ask for more info to confirm student status.
+**Please do this well in advance of the workshop** as occasionally Autodesk ask for more info to confirm student status.
 
 ## Sign up for an account and download Fusion 360
 - Go to the [Autodesk](https://www.autodesk.com/education/edu-software/overview) website (if it asks to switch to the UK site don't stay on the US site).
