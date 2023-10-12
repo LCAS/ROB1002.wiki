@@ -31,7 +31,7 @@ Test the Camera
 
 Connect remotley to the pi.
 - On laptop connect to MiniRobots WiFi network.
-- Open a terminal run ```ssh pi@<ip address>```.
+- Open a terminal run ```ssh pi@<ip address>``` OR ```ssh pi@TRILO-XX``` where ```XX``` is the number of the robot e.g. 01, 02...
 
 ## 2. Assembly
 ### Adding the motors and wheels to the main board
