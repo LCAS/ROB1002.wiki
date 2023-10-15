@@ -28,7 +28,11 @@ The CAD software we will be using in the module is Autodesk Fusion 360, it is av
 
 ![6](https://github.com/LCAS/ROB1002/assets/6209386/bac5f4c8-09b9-4b47-853b-9a28cbcad54b)
 
-- If you have an Ubuntu/Linux computer you can access Fusion 360 on any web browser [Fusion 360 Online](https://fusion.online.autodesk.com/).
+- If you have an Ubuntu/Linux computer you can access Fusion 360 on any web browser [Fusion 360 Online](https://fusion.online.autodesk.com/), or the link on the product page under Fusion 360.
+
+![Screenshot 2023-10-15 181340](https://github.com/LCAS/ROB1002/assets/6209386/76785b6f-1723-4bbe-97ec-dd7d93933c8d)
+
+
 - If you have any problems signing up for an account please email or message us on teams.
 
 
