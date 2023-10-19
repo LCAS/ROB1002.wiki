@@ -2,6 +2,11 @@
 
 ## General Resources 
 - [[Autodesk Fusion 360 Account]]
+- [Trilobot Electrical Diagram](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_schematic.pdf)
+- [Trilobot Main Board Drawing](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_main_board_drawing.pdf)
+- [Trilobot Top Board Drawing](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_top_board_drawing.pdf)
+- [Trilobot Front Board Drawing](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_front_board_drawing.pdf)
+- [Trilobot Camera Board Drawing](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_camera_board_drawing.pdf)
 
 ## Workshop Tasks
 - [[Trilobot-Building]]
