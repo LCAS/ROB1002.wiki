@@ -5,6 +5,7 @@
 
 ## Fusion 360 Resources 
 - [[Autodesk Fusion 360 Account]]
+- [CAD Parts](https://github.com/LCAS/ROB1002/tree/main/cad_parts)
 
 ## Trilobot Resources 
 - [Trilobot Main Board Drawing](https://github.com/LCAS/ROB1002/blob/main/documents/trilobot_main_board_drawing.pdf)
