@@ -32,7 +32,7 @@ The CAD software we will be using in the module is Autodesk Fusion 360, it is av
 
 ![Screenshot 2023-10-15 181340](https://github.com/LCAS/ROB1002/assets/6209386/76785b6f-1723-4bbe-97ec-dd7d93933c8d)
 
-When you first launch Fusion 360 on the desktop it will ask you to create or join a team, just create a team with any name.
+- When you first launch Fusion 360 on the desktop it will ask you to create or join a team, just create a team with any name.
 
 - If you have any problems signing up for an account please email or message us on teams.
 
