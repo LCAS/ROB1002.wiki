@@ -8,7 +8,7 @@ If you don't already have a [GitHub](https://github.com/) account create one, it
 
 To link your Raspberry Pi to GitHub you need a SSH key.
 1. Connect to your Trilobot using SSH.
-2. Once connected run ```ssh-keygen -t rsa -b 4096 -C "email@email.com"```, where email@email.com is the email address of your GitHub account.
+2. Once connected run ```ssh-keygen -t rsa -b 4096 -C "email@email.com"```, where `email@email.com` is the email address of your GitHub account.
 3. If it asks for a passphrase leave blank and press enter each time.
 4. Once it has generated a key, go to ```cd .ssh```
 5. Run ```cat id_rsa.pub```
