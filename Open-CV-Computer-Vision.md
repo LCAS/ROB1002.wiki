@@ -1,3 +1,5 @@
+Please make sure you have created a GitHub account and installed VS code as detailed [here](https://github.com/LCAS/ROB1002/wiki/GitHub-&-VS-Code).
+
 ## Ultrasonic Sensor
 
 Look at the example script [distance_lights.py](https://github.com/LCAS/ROB1002/blob/main/scripts/distance_lights.py).
