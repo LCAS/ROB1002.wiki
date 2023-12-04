@@ -2,6 +2,7 @@
 
 ## Workshop Tasks
 - [[Trilobot-Building]]
+- [[GitHub-&-VS-Code]]
 
 ## Fusion 360 Resources 
 - [[Autodesk Fusion 360 Account]]
