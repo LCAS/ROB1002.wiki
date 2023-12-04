@@ -3,6 +3,7 @@
 ## Workshop Tasks
 - [[Trilobot-Building]]
 - [[GitHub-&-VS-Code]]
+- [[Open-CV-Computer-Vision]]
 
 ## Fusion 360 Resources 
 - [[Autodesk Fusion 360 Account]]
