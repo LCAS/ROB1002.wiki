@@ -44,7 +44,7 @@ This should print the version of OpenCV installed.
 Press Ctrl D then Ctrl C to exit Python.
 
 Now OpenCV is installed you can run some  example scripts.
-- [https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_live_greyscale.py](opencv_live_greyscale.py) shows the live camera view but converted to grey scale.
+- [opencv_live_greyscale.py](https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_live_greyscale.py) shows the live camera view but converted to grey scale.
 - [opencv_colour_detect.py](https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_colour_detect.py) draws contours around chosen colour objects, you will need to change the values in [these lines](https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_colour_detect.py#L27-L29) to change the colour detected.
 - [opencv_colour_chasing.py](https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_colour_chasing.py) this makes the robot spin on the spot to follow a coloured object, again you will need to change [these lines](https://github.com/LCAS/ROB1002/blob/main/scripts/opencv_colour_chasing.py#L39-L41) to suit other colours.
 
