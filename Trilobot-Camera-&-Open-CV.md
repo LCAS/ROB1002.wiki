@@ -35,7 +35,7 @@ Press Ctrl D then Ctrl C to exit Python.
 - ```sudo apt upgrade```
 - ```sudo apt install python3-opencv```
 
-2. To check OpenCV is installed:
+3. Check OpenCV is installed:
 - ```python```
 - ```import cv2```
 - ```cv2.__version__```
