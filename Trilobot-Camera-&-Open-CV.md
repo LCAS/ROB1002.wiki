@@ -22,14 +22,24 @@ Run ```libcamera-hello -t 0``` a live camera image should now show.
 
 ## OpenCV 
 [OpenCV](https://opencv.org/) is an open source computer vision library we are going to use with the trilobots.
-1. In your Pi's terminal run:
+1. Check OpenCV is already installed:
+- ```python```
+- ```import cv2```
+- ```cv2.__version__```
+
+This should print the version of OpenCV installed.
+Press Ctrl D then Ctrl C to exit Python.
+
+2. If OpenCV is not installed, in your Pi's terminal run:
 - ```sudo apt update```
 - ```sudo apt upgrade```
 - ```sudo apt install python3-opencv```
+
 2. To check OpenCV is installed:
 - ```python```
 - ```import cv2```
 - ```cv2.__version__```
+
 This should print the version of OpenCV installed.
 Press Ctrl D then Ctrl C to exit Python.
 
