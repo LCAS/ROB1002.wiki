@@ -20,10 +20,16 @@ SSH into your Pi and install Raspberry Pi desktop.
 4. Finish
 5. Reboot
 
+Install X11VNC
+
+```sudo apt install x11vnc```
+
+```x11vnc -display :0 -usepw -listen 0.0.0.0```
+
 Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to remotely access your Pi.
 1. Click on File, new connection.
 2. Under VNC server enter your Pi's hostname, click OK.
-3. Double click on the connection icon with your Pi's name.
+3. Double click on the connection icon with your Pi's hostname.
 4. Enter your Pi's user name and password.
 5. It should now show your Pi's desktop.
 
