@@ -24,7 +24,7 @@ Install X11VNC
 
 ```sudo apt install x11vnc```
 
-```x11vnc -display :0 -usepw -listen 0.0.0.0```
+```x11vnc -display :0 -usepw -listen 0.0.0.0 -d```
 
 Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to remotely access your Pi.
 1. Click on File, new connection.
