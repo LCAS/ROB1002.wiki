@@ -11,6 +11,7 @@ Try running the script, the distance from the ultrasonic sensor will be printed 
 ## Raspberry Pi Camera
 
 Install raspberry pi desktop.
+
 ```sudo apt install xserver-xorg raspberrypi-ui-mods```
 
 Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to remotely access your Pi.
