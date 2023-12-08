@@ -9,10 +9,16 @@ The distance (cm) can be obtained from the ultrasonic sensor using the function,
 Try running the script, the distance from the ultrasonic sensor will be printed to the terminal and the robot's light will change depending on the distance. 20cm yellow, 80cm yellow/green and 100cm green.
 
 ## Raspberry Pi Camera
-
-Install raspberry pi desktop.
+SSH into your Pi and install Raspberry Pi desktop.
 
 ```sudo apt install xserver-xorg raspberrypi-ui-mods```
+
+```sudo raspi-config```
+1. System Options
+2. Boot Auto Login
+3. Desktop Autologin
+4. Finish
+5. Reboot
 
 Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to remotely access your Pi.
 1. Click on File, new connection.
