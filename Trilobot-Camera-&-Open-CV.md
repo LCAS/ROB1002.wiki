@@ -36,6 +36,10 @@ Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to rem
 In VNC viewer open a terminal.
 Run ```libcamera-hello -t 0``` a live camera image should now show.
 
+Install PiCamera2
+
+```sudo apt install python3-picamera2```
+
 ## OpenCV 
 [OpenCV](https://opencv.org/) is an open source computer vision library we are going to use with the trilobots.
 1. Check OpenCV is already installed in your Pi's terminal run:
