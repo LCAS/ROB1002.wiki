@@ -1,16 +1,16 @@
 We make no guarantees that OpenCV will work on home computers!
 
-1. Install Python3 make sure its python3.
+1. Install Python3 make sure its Python3.
 2. Install OpenCV.
 3. Test the webcam.
 
 ## Ubuntu/Linux
 ### Python
-1. Check python is already installed run
+1. Check python is already installed run:
 * ```python --version``` 
 * If this returns something like ```Python 3.9.2``` python is already installed.
 
-2. If python is not installed run
+2. If python is not installed run:
 * ```sudo apt update```
 * ```sudo apt install python```
 
