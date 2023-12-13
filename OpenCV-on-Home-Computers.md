@@ -2,6 +2,7 @@ We make no guarantees that OpenCV will work on home computers!
 
 1. Install Python3 make sure its python3.
 2. Install OpenCV.
+3. Test the webcam.
 
 ## Ubuntu/Linux
 ### Python
@@ -80,3 +81,42 @@ We make no guarantees that OpenCV will work on home computers!
 * ```sudo apt install python3-opencv```
 
 3. Check again that OpenCV is installed.
+
+## Test the Webcam
+The code on the module GitHus is designed for Raspberry Pis.
+
+An example to show a webcam using OpenCV, save as a python .py file and run.
+This may not run on all computers and all webcams if this doesn't work try looking on line how to show your webcam.
+
+```
+import cv2
+
+# Open the default camera (camera index 0)
+cap = cv2.VideoCapture(0)
+
+# Check if the camera opened successfully
+if not cap.isOpened():
+    print("Error: Could not open camera.")
+    exit()
+
+# Loop to continuously capture and display frames
+while True:
+    # Capture frame-by-frame
+    ret, frame = cap.read()
+
+    # Check if the frame was captured successfully
+    if not ret:
+        print("Error: Could not read frame.")
+        break
+
+    # Display the frame in a window
+    cv2.imshow('Webcam', frame)
+
+    # Break the loop if the 'q' key is pressed
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+# Release the camera and close the window
+cap.release()
+cv2.destroyAllWindows()
+```
