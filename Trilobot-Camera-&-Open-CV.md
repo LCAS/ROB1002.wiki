@@ -1,4 +1,15 @@
+## Trilobot Raspberry Pi Username and Passsword
+The usernames and passwords on the trilobots have been reset.
+* Username is pi.
+* Password is written underneath.
+* IP and computer name are written underneath.
+
 Please make sure you have created a GitHub account and installed VS code as detailed [here](https://github.com/LCAS/ROB1002/wiki/GitHub-&-VS-Code).
+
+Its always a good idea to update the software on the Pi.
+When SSHed into the pi run:
+* ```sudo apt update```
+* ```sudo apt upgrade```
 
 ## Ultrasonic Sensor
 
@@ -11,38 +22,28 @@ Try running the script, the distance from the ultrasonic sensor will be printed 
 ## Raspberry Pi Camera
 SSH into your Pi and install Raspberry Pi desktop.
 
-```sudo apt install xserver-xorg raspberrypi-ui-mods```
-
-```sudo raspi-config```
-1. System Options
-2. Boot Auto Login
-3. Desktop Autologin
-4. Finish
-5. Reboot
-
-Install X11VNC
-
-```sudo apt install x11vnc```
-
-```x11vnc -display :0 -usepw -listen 0.0.0.0 -d```
-
-Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) to remotely access your Pi.
+Install [VNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) on your computer to remotely access your Pi.
 1. Click on File, new connection.
 2. Under VNC server enter your Pi's hostname, click OK.
+
+![image](https://github.com/LCAS/ROB1002/assets/6209386/889709a1-2681-49b9-9427-e0a63c53100c)
+
 3. Double click on the connection icon with your Pi's hostname.
-4. Enter your Pi's user name and password.
-5. It should now show your Pi's desktop.
+4. If an encryption error pops up click continue.
+5. Enter your Pi's user name and password.
+6. It should now show your Pi's desktop.
+
+### Test the camera
 
 In VNC viewer open a terminal.
+
+![image](https://github.com/LCAS/ROB1002/assets/6209386/d8faadfd-95f0-425d-8a72-59054ebc15b5)
+
 Run ```libcamera-hello -t 0``` a live camera image should now show.
-
-Install PiCamera2
-
-```sudo apt install python3-picamera2```
 
 ## OpenCV 
 [OpenCV](https://opencv.org/) is an open source computer vision library we are going to use with the trilobots.
-1. Check OpenCV is already installed in your Pi's terminal run:
+1. OpenCV should already be installed to check in your Pi's terminal run:
 - ```python```
 - ```import cv2```
 - ```cv2.__version__```
@@ -55,10 +56,7 @@ Press Ctrl D then Ctrl C to exit Python.
 - ```sudo apt upgrade```
 - ```sudo apt install python3-opencv```
 
-3. Check OpenCV is installed:
-- ```python```
-- ```import cv2```
-- ```cv2.__version__```
+3. Check OpenCV is installed.
 
 This should print the version of OpenCV installed.
 Press Ctrl D then Ctrl C to exit Python.
