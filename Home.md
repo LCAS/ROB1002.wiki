@@ -4,6 +4,7 @@
 - [[Trilobot-Building]]
 - [[GitHub-&-VS-Code]]
 - [[Trilobot-Camera-&-Open-CV]]
+- [[OpenCV-on-Home-Computers]]
 
 ## Fusion 360 Resources 
 - [[Autodesk Fusion 360 Account]]
