@@ -91,6 +91,7 @@ The code on the module GitHus is designed for Raspberry Pis.
 
 An example to show a webcam using OpenCV, save as a python .py file and run.
 This may not run on all computers and all webcams if this doesn't work try looking online how to show your webcam.
+To stop code running ```CTRL C``` or press ```q``` if that part is in the code.
 
 ```
 import cv2
