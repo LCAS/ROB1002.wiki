@@ -42,9 +42,9 @@ If you haven't already installed [VS Code](https://code.visualstudio.com/) insta
 7. Click on Open Folder.
 ![image](https://github.com/LCAS/ROB1002/assets/6209386/6bf9e084-215f-478e-aecd-3686eb689330)
 
-8. In the popup window select ```home/```
+8. In the popup window select ```/home/pi```
 
-![image](https://github.com/LCAS/ROB1002/assets/6209386/f9708082-7ec4-4f14-a155-e0756988fbb5)
+![image](https://github.com/LCAS/ROB1002/assets/6209386/d426fea1-697e-47a2-b439-94f83bc9179e)
 
 9. If all works as it should, the Explorer pannel on the left the files on your Pi should be shown.
 
