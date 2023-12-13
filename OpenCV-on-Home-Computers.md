@@ -39,7 +39,9 @@ We make no guarantees that OpenCV will work on home computers!
 * If this returns something like ```Python 3.9.2``` python is already installed.
 
 2. If python is not installed:
-* Go to the [python website](https://www.python.org/downloads/windows/) and download and install the latest python3 release.
+* Go to the [python website](https://www.python.org/downloads/windows/).
+* Click on "Latest Python 3 Release - Python 3.X.X."
+* Download and install the latest python3 release (files are at the bottom for various operating systems).
 
 3. Once installed check again that python is installed.
 
@@ -64,7 +66,9 @@ We make no guarantees that OpenCV will work on home computers!
 * If this returns something like ```Python 3.9.2``` python is already installed.
 
 2. If python is not installed:
-* Go to the [python website](https://www.python.org/downloads/macos/) and download and install the latest python3 release.
+* Go to the [python website](https://www.python.org/downloads/macos/) 
+* Click on "Latest Python 3 Release - Python 3.X.X."
+* Download and install the latest python3 release (files are at the bottom for various operating systems).
 
 3. Once installed check again that python is installed.
 
