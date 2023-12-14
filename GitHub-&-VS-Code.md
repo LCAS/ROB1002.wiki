@@ -2,6 +2,10 @@
 
 You can use sftp or WinSCP to transfer and store your code between your laptops and your trilbots, but the easiest way is to use VS Code and GitHub.
 
+Helpful pages:
+ - [Linux Command Line Cheat Sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+ - [GitHub Cheat Sheet](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
+
 ## Github
 
 If you don't already have a [GitHub](https://github.com/) account create one, it is the easiest way to backup and store your code online and to use version control.
