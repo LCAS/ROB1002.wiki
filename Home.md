@@ -6,6 +6,10 @@
 - [[Trilobot-Camera-&-Open-CV]]
 - [[OpenCV-on-Home-Computers]]
 
+## Raspberry Pi Resources
+ - [Linux Command Line Cheat Sheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
+ - [GitHub Cheat Sheet](https://training.github.com/downloads/github-git-cheat-sheet.pdf)
+
 ## Fusion 360 Resources 
 - [[Autodesk Fusion 360 Account]]
 - [CAD Parts](https://github.com/LCAS/ROB1002/tree/main/cad_parts)
