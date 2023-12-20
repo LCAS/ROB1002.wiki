@@ -87,7 +87,7 @@ We make no guarantees that OpenCV will work on home computers!
 3. Check again that OpenCV is installed.
 
 ## Test the Webcam
-The code on the module GitHus is designed for Raspberry Pis.
+The code on the module GitHub is designed for Raspberry Pis.
 
 An example to show a webcam using OpenCV, save as a python .py file and run.
 This may not run on all computers and all webcams if this doesn't work try looking online how to show your webcam.
