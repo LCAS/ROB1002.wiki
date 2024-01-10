@@ -69,9 +69,9 @@ Now OpenCV is installed you can run some  example scripts.
 ![image](https://github.com/LCAS/ROB1002/assets/6209386/6cd1f7eb-e90c-4a65-9e8c-e4800e3cbfbe)
 
 ## HSV Colour Space
-Hue (0 - 179) - Colour (Red, Green...)
-Saturation (0 - 255) - How grey/dull the colour is.
-Value (0 - 255) - Brightness 
+- Hue (0 - 179) - Colour (Red, Green...)
+- Saturation (0 - 255) - How grey/dull the colour is.
+- Value (0 - 255) - Brightness 
 
 ![OpenCV HSV Colour](https://github.com/LCAS/ROB1002/assets/6209386/bc99b93f-e3f5-4141-9166-7c823ddc60e0)
 
