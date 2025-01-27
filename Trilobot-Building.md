@@ -238,6 +238,13 @@ sudo rm -r ~/v0.0.2.zip
 
 Once everything's installed, it's probably a good idea to reboot again.
 
+### Enable the Pi's I2C Interface
+- To allow the Python scripts to interface with the I/O pins enable the I2C Interface.
+- Run the Raspberry Pi config  `sudo raspi-config`.
+- Navigate to `Interfacing Options`.
+- Then `I2C`.
+- Then select `Yes` to enable.
+
 ## 4. Running your first example
 Navigate into the examples folder with:
 ```
